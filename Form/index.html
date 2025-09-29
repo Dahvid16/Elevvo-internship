@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Contact Form</title>
+</head>
+<body>
+    <header>
+        <div class="title">
+            <h2>Dahvidweb</h2>
+        </div>
+    </header>
+    <div class="container">
+        <form action="#" id="contact-form">
+            <div class="info-div">
+                <h3>Contact Form</h3>
+                <p>Please provide correct information as they will be used to reach out</p>
+            </div>
+            <div class="Form-div">
+                <div class="input-div">
+                    <label for="firstName">
+                        First Name
+                    </label>
+                    <input class="input" id="firstName" type="text" name="firstname" placeholder="e.g John"/>
+                    <div class="error-message">This field is required</div>
+                </div>
+                <div class="input-div">
+                    <label for="last-name">
+                        Last name
+                    </label>
+                    <input class="input" type="text" id="last-name" name="lastname" placeholder="e.g Jude"/>
+                    <div class="error-message">This field is required</div>
+                </div>
+                <div class="input-div">
+                    <label for="email-input">
+                        Email Address
+                    </label>
+                    <input class="input" type="email" id="email-input" placeholder="e.g contact@email.com" />
+                    <div class="error-message">This field is required</div>
+                </div>
+                <div class="input-div">
+                    <label for="number-input">
+                        Phone number
+                    </label>
+                    <input class="input" type="tel" name="number" id="number-input" maxlength="14" placeholder="0000 ..."/>
+                    <div class="error-message">This field is required</div>
+                </div>
+                <div class="input-div">
+                    <label for="select-input"> Subject</label>
+                    <select name="subject" id="select-input">
+                        <option value="Subject">No selection</option>
+                        <option value="Hire">Hire</option>
+                        <option value="Collaboration">Collaboration</option>
+                        <option value="Referral">Referral</option>
+                        <option value="Complain">Complain</option>
+                        <option value="Others">Others</option>
+                    </select>
+                    <div class="error-message">Selection is required</div>
+                </div>
+                <div class="input-div">
+                    <label for="message-div">Message</label>
+                    <textarea name="message" id="message-div" placeholder="Good day, writi......"></textarea>
+                    <div class="error-message">This field is require</div>
+                </div>
+                <div class="message-div">
+                    <input class="checked" type="checkbox" name="consent" class="checked-box" id="consent"/> I consent to the use of the information provided to reaching me
+                    <div class="error-message">Please check!</div>
+                </div>
+                <div>
+                    <button type="submit" class="submit">Submit</button>
+                </div>
+            </div>
+        </form>
+        <div class="modal">
+            <div class="success-div">
+                <p>Your contact form has been submitted successfully</p>
+                <p>Thank You</p>
+            </div>
+            <div class="back"></div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
